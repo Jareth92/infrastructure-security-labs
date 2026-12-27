@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jareth Valdes — a personal portfolio of evidence-driven networking, Linux infrastructure, and defensive security labs.">
+  <meta name="color-scheme" content="dark">
+  <title>Infrastructure &amp; Security Labs | Jareth Valdes</title>
+  <link rel="stylesheet" href="./portfolio.css">
+  <script defer src="./labs.js"></script>
+  <script defer src="./portfolio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Infrastructure and Security Labs, home">
+        <span class="brand-symbol" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span><strong>INFRASEC</strong><small>LAB PORTFOLIO</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#labs">Labs</a>
+        <a href="#approach">Approach</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="nav-github" href="https://github.com/Jareth92/infrastructure-security-labs">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="container">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <div class="intro"><span class="pulse-dot" aria-hidden="true"></span> Independent engineering portfolio</div>
+          <h1 id="hero-title">Infrastructure.<br>Security.<br><span>Tested by design.</span></h1>
+          <p class="hero-text">Hands-on experiments in networking, Linux systems, and defensive security. From conceptual designs to controlled failures, measured outcomes, and documented recovery.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#labs">Explore the labs <span aria-hidden="true">→</span></a>
+            <a class="button secondary" href="https://github.com/Jareth92/infrastructure-security-labs">Source repository <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="byline">Built by <strong>Jareth Valdes</strong> <span>·</span> Computer Engineering student</p>
+        </div>
+        <figure class="hero-figure" aria-labelledby="figure-title">
+          <div class="figure-head">
+            <span class="figure-title" id="figure-title"><span class="signal-dot"></span> Routing &amp; resilience topology</span>
+            <span class="mono figure-ref">LAB-002</span>
+          </div>
+          <div class="topology" role="img" aria-label="Conceptual topology. Host A and host B are connected by static routes to R1. R1, R2 and R3 form a triangular OSPF topology. eBGP runs along R1 to R2 and R2 to R3, not R1 to R3.">
+            <span class="wire host-wire"></span>
+            <span class="wire ospf-left"></span><span class="wire ospf-right"></span><span class="wire ospf-bottom"></span>
+            <span class="wire bgp-left"></span><span class="wire bgp-bottom"></span>
+            <div class="topo-node host host-a"><span class="node-icon" aria-hidden="true">▣</span><strong>Host A</strong><small>Client</small></div>
+            <div class="topo-node host host-b"><span class="node-icon" aria-hidden="true">▣</span><strong>Host B</strong><small>HTTP</small></div>
+            <div class="topo-node router router-one"><span class="node-icon" aria-hidden="true">↔</span><strong>R1</strong><small>Edge</small></div>
+            <div class="topo-node router router-two"><span class="node-icon" aria-hidden="true">↔</span><strong>R2</strong><small>Transit</small></div>
+            <div class="topo-node router router-three"><span class="node-icon" aria-hidden="true">↔</span><strong>R3</strong><small>Transit</small></div>
+          </div>
+          <div class="figure-legend"><span><i class="legend-static"></i>Static</span><span><i class="legend-ospf"></i>OSPF</span><span><i class="legend-bgp"></i>eBGP</span></div>
+          <figcaption><span>Conceptual topology · management network omitted</span><a href="https://github.com/Jareth92/infrastructure-security-labs/tree/main/labs/002-routing-and-resilience">Technical notes ↗</a></figcaption>
+        </figure>
+      </section>
+      <section class="metrics" aria-label="Portfolio overview">
+        <div class="metric"><span class="mono metric-eyebrow">PORTFOLIO</span><strong id="lab-count">2</strong><span>Documented labs</span></div>
+        <div class="metric"><span class="mono metric-eyebrow">LAB-001</span><strong>7<span class="dim">/7</span></strong><span>Completed phases</span></div>
+        <div class="metric"><span class="mono metric-eyebrow">LAB-002</span><strong>35</strong><span>Documented activities</span></div>
+        <div class="metric"><span class="mono metric-eyebrow">LAB-002</span><strong>12<span class="dim">/12</span></strong><span>SHA-256 matches</span></div>
+      </section>
+      <section id="labs" class="section lab-section" aria-labelledby="labs-title">
+        <div class="section-intro">
+          <div class="heading-group"><h2 id="labs-title">Lab collection<span>.</span></h2><p>Explore the architecture, outcomes, and lessons behind each experiment.</p></div>
+          <a class="text-link" href="https://github.com/Jareth92/infrastructure-security-labs/blob/main/ROADMAP.md">Learning roadmap <span aria-hidden="true">↗</span></a>
+        </div>
+        <div id="filters" class="filters" aria-label="Filter labs by topic"><span class="filter-label">Focus:</span></div>
+        <p id="results-summary" class="sr-only" aria-live="polite"></p>
+        <div id="lab-grid" class="lab-grid" aria-live="polite">
+          <noscript>
+            <div class="noscript-note"><a href="https://github.com/Jareth92/infrastructure-security-labs/tree/main/labs/001-secure-infrastructure">001 · Secure Infrastructure Lab</a><p>7 documented phases in Linux, SSH, firewall and audit.</p><a href="https://github.com/Jareth92/infrastructure-security-labs/tree/main/labs/002-routing-and-resilience">002 · Routing &amp; Resilience Lab</a><p>35 activities in routing, recovery and defensive controls.</p></div>
+          </noscript>
+        </div>
+        <div class="scope-note"><span class="scope-icon" aria-hidden="true">✓</span><p><strong>Evidence first.</strong> Results come from controlled personal lab experiments. Public case studies contain sanitized summaries, not raw captures or deployment-ready configurations. Synthetic experiments are labeled.</p></div>
+      </section>
+      <section id="approach" class="section approach-section" aria-labelledby="approach-title">
+        <div class="section-intro"><div class="heading-group"><h2 id="approach-title">Engineering approach<span>.</span></h2><p>A consistent workflow for learning, testing, and communicating results.</p></div></div>
+        <ol class="process">
+          <li><span class="step-no">01</span><strong>Design</strong><p>Define concepts, topology, authorized scope, and acceptance criteria.</p></li>
+          <li><span class="step-no">02</span><strong>Implement</strong><p>Construct a controlled environment and establish a working baseline.</p></li>
+          <li><span class="step-no">03</span><strong>Validate</strong><p>Compare expected behavior with positive, negative, and recovery tests.</p></li>
+          <li><span class="step-no">04</span><strong>Document</strong><p>Record measurements, limitations, and reproducible evidence summaries.</p></li>
+        </ol>
+        <a class="text-link process-link" href="https://github.com/Jareth92/infrastructure-security-labs/blob/main/templates/LAB_TEMPLATE.md">Explore the lab template <span aria-hidden="true">↗</span></a>
+      </section>
+      <section id="about" class="section about-section" aria-labelledby="about-title">
+        <div class="about-card">
+          <div class="about-avatar" aria-hidden="true">JV<span>.</span></div>
+          <div class="about-content"><p class="mono eyebrow">ABOUT THE PORTFOLIO</p><h2 id="about-title">Jareth Valdes</h2><p>Computer Engineering student exploring the intersection of infrastructure, security, cloud, and software engineering. This is a living record of self-directed practical learning.</p><a class="text-link" href="https://github.com/Jareth92">GitHub profile <span aria-hidden="true">↗</span></a></div>
+          <div class="about-focus"><h3>Current focus</h3><ul><li>Networking &amp; infrastructure engineering</li><li>Cloud security &amp; DevSecOps</li><li>Defensive security &amp; reliability</li></ul></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Jareth Valdes <span class="muted">·</span> Independent learning portfolio</span><a href="https://github.com/Jareth92/infrastructure-security-labs">Repository ↗</a></div></footer>
+  <dialog id="lab-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <button id="close-dialog" class="close-dialog" type="button" aria-label="Close lab details">×</button>
+      <div id="dialog-content"></div>
+    </div>
+  </dialog>
+</body>
+</html>
