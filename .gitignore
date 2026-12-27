@@ -1,0 +1,21 @@
+# Raw evidence and local credentials/configurations are private.
+*.pcap
+*.pcapng
+*.key
+*.pem
+*.p12
+*.pfx
+*.tar.gz
+*.zip
+*.log
+*.dat
+.env
+.env.*
+!*.example
+private/
+raw-evidence/
+screenshots/
+secrets/
+config-backups/
+__pycache__/
+.DS_Store
