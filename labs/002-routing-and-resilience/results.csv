@@ -1,0 +1,32 @@
+check,observed,assessment,evidence_type
+veth_bidirectional_replies,6/6,pass,documented observation
+forwarding_disabled_replies,0/2,expected_negative,documented observation
+forwarding_enabled_replies,6/6,pass,documented observation
+static_link_down_replies,0/3,expected_negative,documented observation
+static_link_restored_replies,3/3,pass,documented observation
+ospf_direct_cost,10,observed,documented observation
+ospf_alternate_cost,20,observed,documented observation
+ospf_restored_cost,10,observed,documented observation
+bgp_table_before,3,observed,documented observation
+bgp_table_withdrawal,2,expected_negative,documented observation
+bgp_table_restored,3,pass,documented observation
+rebuild_exit_code,0,pass,documented observation
+rebuild_namespaces,5,pass,documented observation
+ospf_initial_post_rebuild_replies,0/3,unexpected_failure,documented observation
+ospf_final_post_rebuild_bidirectional_replies,10/10,recovered,documented observation
+http_requests_200,5/5,pass,documented observation
+http_latency_sample_1_ms,3.091,observed,documented observation
+http_latency_sample_2_ms,2.077,observed,documented observation
+http_latency_sample_3_ms,2.250,observed,documented observation
+http_latency_sample_4_ms,2.647,observed,documented observation
+http_latency_sample_5_ms,2.498,observed,documented observation
+http_latency_mean_ms,2.513,derived,arithmetic mean of five reported samples
+synthetic_alert_windows,3,simulated,offline model
+http_rate_limit_status_sequence,200 200 429 200,pass,documented observation
+fim_modified_file,mismatch detected,pass,documented observation
+fim_restored_files,2/2 matches,pass,documented observation
+local_encryption_wrong_key,rejected,pass,documented observation
+local_encryption_modified_token,rejected,pass,documented observation
+local_encryption_recovery,original message recovered,pass,documented observation
+sha256_manifest_linux,12/12,pass,documented observation
+sha256_manifest_windows,12/12,pass,documented observation
