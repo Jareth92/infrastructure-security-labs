@@ -1,0 +1,16 @@
+check,expected,observed,assessment,evidence_type
+private_link,bidirectional reachability,bidirectional reachability,pass,documented observation
+http_running,HTTP 200,HTTP 200,pass,documented observation
+http_stopped,connection unavailable,connection unavailable,pass,documented observation
+http_body_bytes,69,69,pass,documented packet-view observation
+http_response_interval_ms,descriptive measurement,12.521,observed_single_sample,documented packet-view observation
+ssh_key,authorized key accepted,accepted,pass,documented observation
+ssh_no_key,access rejected,rejected,pass,documented observation
+firewall_ssh,new SSH permitted,permitted,pass,documented observation
+firewall_http_remote,remote HTTP blocked,timeout and logged block,pass,documented observation
+firewall_http_local,local HTTP allowed,HTTP 200,pass,documented observation
+restricted_identity,administrative elevation denied,denied,pass,documented observation
+shared_file,authorized read allowed,allowed,pass,documented observation
+private_file,unauthorized read denied,denied,pass,documented observation
+shared_file_write,unauthorized write denied,denied,pass,documented observation
+reboot_persistence,validated after reboot,not tested,not_tested,report limitation
